@@ -1,0 +1,7 @@
+# AI Voice Assistant – Python requirements
+# Install with:  pip install -r requirements.txt
+
+anthropic>=0.25.0
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+pyaudio>=0.2.13       # microphone input (may need manual build on Termux)
